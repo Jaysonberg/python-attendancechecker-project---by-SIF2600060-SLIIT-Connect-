@@ -30,6 +30,17 @@ while True:
 
 while True:
   try:
+    course_attending = str(input("Please enter the course you are attending:")).lower()
+  except ValueError:
+    print("############################################################################################################")
+    print("Please re-enter the course name properly")
+    print("############################################################################################################")
+  else:
+    print("############################################################################################################")
+    break
+
+while True:
+  try:
     Total_classes = int(input("Please enter the num of classes held:"))
   except ValueError:
     print("############################################################################################################")
@@ -69,5 +80,10 @@ eligibity_message()
 pass_status=eligibity_message()
 
 ################### OUTPUT ##################################
-print(student_name, "is",pass_status,"to attend the exam because they have a percentage of",str(received_percentage)+"%")
+print(student_name, "is",pass_status,"to attend the" ,str(course_attending),  "exam because they have a percentage of",str(received_percentage)+"%")
+print("############################################################################################################")
+print("Name:",str(student_name))
+print("Course attending:",str(course_attending))
+print("Percentage:",str(received_percentage)+"%")
+print("Status:",str(pass_status))
 print("############################################################################################################")
